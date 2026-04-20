@@ -1,0 +1,6 @@
+@Minimal_API.Auth_HostAddress = http://localhost:5023
+
+GET {{Minimal_API.Auth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
